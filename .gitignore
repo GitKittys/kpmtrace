@@ -1,0 +1,16 @@
+# 构建产物（源码构建即可复现，不入库）
+*.o
+*.kpm
+*.so
+kpm-trace-server
+
+# 运行/调试输出
+*.log
+nul
+
+# 本地工具配置
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
